@@ -9,3 +9,5 @@ In the editor you can add the different types of nodes:
 Once created they can be wired together using the handles on their inputs and outputs.
 
 The RootNode defines the starting point for the tree, wire it to where you want your tree to begin executing.
+
+Once your Behavior Tree is ready, add a Agent component to a game object and set its Tree reference to the Behavior Tree you want it to execute.
